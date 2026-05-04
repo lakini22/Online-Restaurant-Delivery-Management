@@ -1,0 +1,381 @@
+/* Container Styling */
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+  }
+  .error {
+    color: red;
+    font-size: 12px;
+    margin-top: 5px;
+  }
+  
+  
+  /* Form Heading */
+  .add-item h2 {
+    color: #343a40;
+    margin-bottom: 20px;
+  }
+  
+  
+  /* Form Styling */
+  form {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 14px 18px rgba(0, 0, 0, 0.15);
+    width: 80%;
+  }
+  
+  .feild{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100%;
+  }
+  
+  /* Label Styling */
+  .feild label {
+    text-align: start;
+    margin-bottom: 10px;
+  }
+  
+  
+  
+  /* Input Styling */
+  form input {
+    margin-bottom: 16px;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #495057;
+    outline: none;
+    width: 90%;
+    transition: border-color 0.3s;
+  }
+  
+  form input:focus {
+    border-color: #80bdff;
+  }
+  
+  /* Select Styling */
+  form select {
+    margin-bottom: 16px;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #495057;
+    outline: none;
+    width: 95%;
+    transition: border-color 0.3s;
+  }
+  
+  /* Select Focus Styling */
+  form select:focus {
+    border-color: #80bdff;
+  }
+  
+  /* Optional: Add Styling for Disabled State */
+  form select:disabled {
+    background-color: #e9ecef;
+    cursor: not-allowed;
+  }
+  
+  /* Optional: Add Styling for Error State */
+  form .feild select.error {
+    border-color: #e74e4e;
+  }
+  
+  
+  
+  
+  
+  /* Responsive Design */
+  @media (max-width: 600px) {
+    .add-item {
+        padding: 10px;
+    }
+  
+    form {
+        width: 100%;
+        padding: 15px;
+    }
+  }
+  
+ 
+  .upper-btn-bar {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 75px;
+    margin-top: 25px;
+  }
+  
+  .headdingbar {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      width: 100%;
+  }
+  
+  .headdingbar h2 {
+    width: 50%;
+    text-align: start;
+  }
+  
+  .main-section {
+    display: flex;
+    flex-direction: row;
+  }
+  
+  .sec-1 {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .sec-2 {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+  }
+  
+  .form-btn {
+    display: flex;
+    justify-content: center;
+  }
+
+  /* Search Button Container */
+  .searchbtn {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: flex-end;
+      width: 100%;
+      margin-bottom: 20px;
+  }
+  
+  /* Search Input Styling */
+  .in {
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+    margin-right: 10px;
+    width: 45%;
+  }
+  
+  .in:focus {
+    border-color: #80bdff;
+  }
+  
+  
+  
+  /* Table Styling */
+  table {
+    width: 100%;
+    max-width: 10000px;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  table th, table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+  }
+  
+  table th {
+    background-color: #ffffff;
+    color: #000000;
+    font-weight: bold;
+  }
+  
+  table tr:hover {
+    background-color: #f1f1f1;
+  }
+  
+  table tr:last-child td {
+    border-bottom: none;
+  }
+  
+  /* Action Links and Buttons */
+  
+  
+  
+  
+  
+  /* Generate PDF Button */
+  .btn2 {
+    padding: 10px 20px;
+    background-color: #5EA83B;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin: 5px;
+    text-decoration: none;
+  }
+  
+  .btn2 {
+    background-color: #218838;
+  }
+  
+  .btn3 {
+    padding: 10px 20px;
+    background-color: #E74E4E;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin: 5px;
+    text-decoration: none;
+  }
+  
+  .btn3 {
+    background-color: #ff4242;
+  }
+  
+  .btn1 {
+    background-color: #A87F68;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin: 5px;
+    text-decoration: none;
+  }
+  
+  .btn1:hover {
+    background-color: #AE7453;
+  }
+  
+  .upper-btn-bar {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 75px;
+    margin-top: 25px;
+  }
+  
+  .headdingbar {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      width: 100%;
+  }
+  
+  .headdingbar h2 {
+    width: 50%;
+    text-align: start;
+  }
+  
+  .report {
+    margin-top: 30px;
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  .modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .modal-content {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    width: 400px;
+    text-align: center;
+  }
+  
+  .modal-content input, .modal-content textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+  }
+
+  .modal-content select {
+    margin-bottom: 16px;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #495057;
+    outline: none;
+    width: 95%;
+    transition: border-color 0.3s;
+  }
+  
+  .modal-content button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    background: #ad333e;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 40px;
+  }
+  
+  .modal-content button:hover {
+    background: #ad333daf;
+  }
+
+  .filter-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+  }
+
+  .filter-section label {
+    font-size: larger;
+    font-weight: 700;
+    margin: 10px;
+  }
+  
+  .filter-section .filter {
+    margin-bottom: 16px;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #495057;
+    outline: none;
+    width: 30%;
+    transition: border-color 0.3s;
+  }

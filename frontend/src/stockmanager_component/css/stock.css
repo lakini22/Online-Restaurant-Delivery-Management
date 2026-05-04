@@ -1,0 +1,462 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+.container-form {
+  background-color: white;
+  max-width: 85%;
+  margin: 50px auto;
+  margin-top: 6%;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+form {
+  width: 95%;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.form-control,
+.form-select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 40px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #ad333e;
+  outline: none;
+  box-shadow: 0 0 6px rgba(173, 51, 62, 0.5);
+  border-width: 2px;
+}
+
+.btn {
+  background-color: #ad333e;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #a0444c;
+}
+
+.text-danger {
+  color: #e74c3c;
+  font-size: 14px;
+  margin-top: -5px;
+  margin-bottom: 10px;
+}
+
+.mb-3 {
+  margin-bottom: 20px;
+}
+
+/* Flexbox for two columns */
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.form-col {
+  flex: 1;
+  min-width: 300px;
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+}
+
+
+
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .nav {
+    width: 90%;
+    justify-content: center;
+    justify-items: center;
+  }
+  
+  .navbar1 {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    width: 50%;
+    height: auto;
+    top: 0;
+    text-align: center;
+  }
+  
+  .navbar1 a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 5px;
+    display: block;
+    text-align: left;
+    transition: background 0.3s;
+  }
+  
+  @media screen and (max-width: 600px) {
+    .navbar1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Aligns items to the start */
+  padding: 20px;
+  height: 100vh;
+  position: fixed;
+  width: 100%;
+}
+
+.navbar1 a {
+  display: block; /* Make anchor a block-level element */
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  margin: 5px 0;
+}
+  }
+ button {
+  display: block; /* Use block to ensure it takes full width */
+  width: 100%; /* Set width to 100% for full coverage */
+  padding: 10px;
+  background-color: #ad333e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 18px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+  
+
+  /* Dashboard */
+  body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.report { 
+    max-width: 95%;
+    margin: 100px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.report h3 { 
+    color: #333;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.report p {
+    color: #555;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.chart-container {
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.pdf-content {
+    padding: 20px;
+}
+
+.pdf-title {
+    color: #333;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+    color: #333;
+}
+
+table th {
+    background-color: #ad333d27;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.report-btn-container {
+  width: 100%;
+  text-align: center;
+}
+
+.btn {
+    display: inline-block; 
+    width: 30%;
+    padding: 10px;
+    background-color: #ad333e;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+button:hover {
+    background-color: #ad333dc2;
+}
+
+@media (max-width: 600px) {
+    .report { 
+        padding: 10px;
+        margin: 20px;
+    }
+
+    .report h3, .pdf-title { 
+        font-size: 18px;
+    }
+
+    table th, table td {
+        font-size: 14px;
+    }
+}
+
+
+
+
+/* All Stocks */
+
+.top {
+  width: 95%;
+}
+
+.stock-search-container {
+    display: flex;
+    justify-content: center;
+    margin: 100px 0 20px 0;
+}
+
+.stock-search-input {
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    width: 300px;
+    margin-right: 10px;
+}
+
+.stock-search-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #ad333e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.stock-search-button:hover {
+    background-color: #ad333da4;
+}
+
+.stock-table-container {
+    margin: 20px;
+    overflow-x: auto;
+}
+
+.stock-table-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.stock-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.stock-table th, .stock-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+.stock-table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+.stock-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.generate-report-button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #ad333e;
+    color: white;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    width: 15%;
+}
+
+.generate-report-button:hover {
+    background-color: #ad333db3;
+}
+
+.stock-table {
+  width: 100%;
+  table-layout: fixed; 
+  border-collapse: collapse; 
+}
+
+.stock-table th, .stock-table td {
+  padding: 8px; 
+  border: 1px solid #ddd; 
+  text-align: left; 
+}
+
+.name-column {
+  width: 30%; 
+}
+
+.quantity-column {
+  width: 5%; 
+  text-align: center;
+}
+
+.stocktype-column {
+  width: 15%; 
+}
+
+.unitPrice-column {
+  width: 10%; 
+}
+
+.manufacturedDate-column {
+  width: 15%; 
+}
+
+.expiryDate-column {
+  width: 15%; 
+}
+
+.action-column {
+  width: 10%;
+}
+
+.action-column button a {
+  color: white;
+  text-decoration: none; 
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  width: 400px;
+  text-align: center;
+}
+
+.modal-content input, .modal-content textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.modal-content button {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  background: #ad333e;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 40px;
+}
+
+.modal-content button:hover {
+  background: #ad333daf;
+}
+

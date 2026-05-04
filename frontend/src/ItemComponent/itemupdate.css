@@ -1,0 +1,57 @@
+/* Container Styling */
+.item-update {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Heading Styling */
+.item-update h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #343a40;
+}
+
+/* Label Styling */
+.item-update lable {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #495057;
+}
+
+/* Input Field Styling */
+.item-update input[type="text"] {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #aab0b6;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.item-update input[type="text"]:focus {
+  border-color: #80bdff;
+}
+
+/* Button Styling */
+.item-update button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.item-update button:hover {
+  background-color: #0056b3;
+}
